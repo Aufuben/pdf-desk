@@ -37,6 +37,14 @@ pdf-desk stamp in.pdf --text "仅供报销" -o out.pdf
 pdf-desk stamp in.pdf --text "内部资料" --font /path/to/NotoSansSC-Regular.otf -o out.pdf
 ```
 
+## 图形界面
+
+可选本地窗口，功能与命令行相同。输入路径和输出路径始终显示为绝对路径。
+
+```bash
+pdf-desk gui
+```
+
 ## 选项
 
 | 命令 | 常用参数 |
@@ -47,7 +55,7 @@ pdf-desk stamp in.pdf --text "内部资料" --font /path/to/NotoSansSC-Regular.o
 
 ## English
 
-Merge, split, rotate, compress, strip metadata, and watermark PDFs. Every command writes a new `-o` path.
+Merge, split, rotate, compress, strip metadata, and watermark PDFs. Every command writes a new `-o` path. Optional local GUI: `pdf-desk gui`.
 
 ## 许可
 

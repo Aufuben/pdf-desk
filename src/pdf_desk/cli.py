@@ -101,6 +101,8 @@ def build_parser() -> argparse.ArgumentParser:
     )
     stamp.add_argument("--opacity", type=float, default=0.28, help="Fill opacity 0-1")
     stamp.add_argument("--angle", type=float, default=35.0, help="Rotation angle")
+
+    sub.add_parser("gui", help="Open the local graphical interface")
     return parser
 
 
@@ -133,6 +135,10 @@ def main(argv: list[str] | None = None) -> int:
                 opacity=args.opacity,
                 angle=args.angle,
             )
+        elif args.command == "gui":
+            from pdf_desk.gui import launch
+
+            return launch()
         else:
             parser.print_help()
             return 1
