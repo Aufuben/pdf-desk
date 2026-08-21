@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "pdf-desk"
 version = "0.1.0"
-description = "Local PDF toolkit for homework, reimbursement, and contracts. No upload. No LLM."
+description = "Local PDF toolkit for homework, reimbursement, and contracts."
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.11"

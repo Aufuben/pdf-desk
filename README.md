@@ -39,7 +39,7 @@ pdf-desk stamp in.pdf --text "内部资料" --font /path/to/NotoSansSC-Regular.o
 
 ## 图形界面
 
-可选本地窗口，功能与命令行相同。输入路径和输出路径始终显示为绝对路径。
+可选本地窗口。输入路径和输出路径始终显示为绝对路径。
 
 ```bash
 pdf-desk gui
