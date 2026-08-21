@@ -17,8 +17,6 @@ from pypdf.generic import (
 )
 
 
-INFO_KEYS = ("/Author", "/Title", "/Creator", "/Producer", "/ModDate")
-
 BUNDLED_FONT_CANDIDATES = (
     Path(__file__).resolve().parent / "fonts" / "PdfDeskSC.otf",
     Path(__file__).resolve().parent / "fonts" / "PdfDeskSC.ttf",
